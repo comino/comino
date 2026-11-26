@@ -8,7 +8,7 @@ TITLE = "sven@eliasson"
 INFO = [
     ("OS", "macOS, Arch Linux (Omarchy)"),
     ("Host", "Munich, Germany"),
-    ("Web", "sveneliasson.de"),
+    ("Blog", "https://sveneliasson.de"),
     ("Focus", "Time Series & AI Agents"),
     ("Tools", "Claude Code, Codex, DuckDB"),
     None,
